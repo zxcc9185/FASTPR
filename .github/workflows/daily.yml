@@ -2,9 +2,8 @@ name: Daily Best Proxy Update
 
 on:
   schedule:
-    # اجرای خودکار هر ۶ ساعت یک‌بار (برای روزانه به '0 3 * * *' تغییر دهید)
     - cron: '0 */6 * * *'
-  workflow_dispatch: # اجرای دستی با یک کلیک
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -36,11 +35,11 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add fastest_proxies.json proxies_detailed.json proxies.txt
+          git add fastest_proxies.json proxies_detailed.json universal_sni_proxies.json proxies.txt
           if git diff --staged --quiet; then
             echo "No updates to commit."
           else
             COUNT=$(python -c "import json; print(len(json.load(open('fastest_proxies.json'))))")
-            git commit -m "Auto: Update ${COUNT} verified lowest-ping proxies [skip ci]"
+            git commit -m "Auto: Update ${COUNT} verified port-443 proxies [skip ci]"
             git push
           fi
