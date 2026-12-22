@@ -8,8 +8,20 @@
     "ip": "103.159.170.124:443"
   },
   {
+    "country": "Brazil",
+    "ip": "201.16.130.6:443"
+  },
+  {
     "country": "Canada",
     "ip": "155.138.128.135:443"
+  },
+  {
+    "country": "Estonia",
+    "ip": "217.78.239.50:443"
+  },
+  {
+    "country": "Germany",
+    "ip": "130.61.239.118:443"
   },
   {
     "country": "Hong Kong",
@@ -29,7 +41,7 @@
   },
   {
     "country": "Kazakhstan",
-    "ip": "94.131.92.95:443"
+    "ip": "185.234.114.165:443"
   },
   {
     "country": "Netherlands",
@@ -41,7 +53,11 @@
   },
   {
     "country": "Singapore",
-    "ip": "164.52.2.100:443"
+    "ip": "43.156.116.194:443"
+  },
+  {
+    "country": "South Africa",
+    "ip": "102.130.120.40:443"
   },
   {
     "country": "South Korea",
@@ -65,10 +81,10 @@
   },
   {
     "country": "United Kingdom",
-    "ip": "172.187.200.28:443"
+    "ip": "64.176.181.12:443"
   },
   {
     "country": "United States",
-    "ip": "138.249.133.40:443"
+    "ip": "150.136.54.5:443"
   }
 ]
