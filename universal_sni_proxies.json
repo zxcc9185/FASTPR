@@ -1,342 +1,352 @@
 [
   {
     "country": "United States",
-    "ip": "52.230.146.177:443",
-    "avg_latency_ms": 47.1
-  },
-  {
-    "country": "United States",
-    "ip": "128.203.252.97:443",
-    "avg_latency_ms": 47.9
-  },
-  {
-    "country": "United States",
-    "ip": "172.212.108.47:443",
-    "avg_latency_ms": 91.9
-  },
-  {
-    "country": "United States",
-    "ip": "150.136.54.5:443",
-    "avg_latency_ms": 90.0
-  },
-  {
-    "country": "United States",
-    "ip": "141.148.1.33:443",
-    "avg_latency_ms": 93.5
-  },
-  {
-    "country": "United States",
-    "ip": "150.136.226.19:443",
-    "avg_latency_ms": 97.2
-  },
-  {
-    "country": "United States",
-    "ip": "35.239.174.101:443",
-    "avg_latency_ms": 118.0
+    "ip": "154.9.227.100:443",
+    "avg_latency_ms": 49.7
   },
   {
     "country": "United States",
     "ip": "138.249.133.40:443",
-    "avg_latency_ms": 117.8
+    "avg_latency_ms": 178.2
   },
   {
     "country": "United States",
-    "ip": "20.39.37.65:443",
-    "avg_latency_ms": 117.2
-  },
-  {
-    "country": "United States",
-    "ip": "158.101.97.163:443",
-    "avg_latency_ms": 108.4
-  },
-  {
-    "country": "United States",
-    "ip": "20.106.211.232:443",
-    "avg_latency_ms": 122.5
-  },
-  {
-    "country": "United States",
-    "ip": "154.9.227.100:443",
-    "avg_latency_ms": 154.0
+    "ip": "128.203.252.97:443",
+    "avg_latency_ms": 178.8
   },
   {
     "country": "United States",
     "ip": "150.136.14.119:443",
-    "avg_latency_ms": 115.1
-  },
-  {
-    "country": "United States",
-    "ip": "178.156.139.174:443",
-    "avg_latency_ms": 130.5
+    "avg_latency_ms": 184.1
   },
   {
     "country": "United States",
     "ip": "150.136.81.108:443",
-    "avg_latency_ms": 126.4
-  },
-  {
-    "country": "Canada",
-    "ip": "155.138.128.135:443",
-    "avg_latency_ms": 145.8
+    "avg_latency_ms": 182.5
   },
   {
     "country": "United States",
-    "ip": "8.221.126.227:443",
-    "avg_latency_ms": 131.2
+    "ip": "52.230.146.177:443",
+    "avg_latency_ms": 181.3
   },
   {
     "country": "United States",
-    "ip": "204.12.225.226:443",
-    "avg_latency_ms": 168.4
-  },
-  {
-    "country": "United States",
-    "ip": "40.160.239.172:443",
-    "avg_latency_ms": 185.5
-  },
-  {
-    "country": "United States",
-    "ip": "34.132.50.119:443",
-    "avg_latency_ms": 166.7
-  },
-  {
-    "country": "United States",
-    "ip": "129.80.166.159:443",
-    "avg_latency_ms": 143.5
-  },
-  {
-    "country": "Canada",
-    "ip": "149.56.109.62:443",
-    "avg_latency_ms": 196.6
-  },
-  {
-    "country": "United Kingdom",
-    "ip": "172.187.200.28:443",
-    "avg_latency_ms": 334.1
-  },
-  {
-    "country": "Canada",
-    "ip": "167.114.67.25:443",
-    "avg_latency_ms": 250.5
-  },
-  {
-    "country": "Italy",
-    "ip": "4.232.64.201:443",
-    "avg_latency_ms": 370.1
-  },
-  {
-    "country": "Poland",
-    "ip": "45.144.49.146:443",
-    "avg_latency_ms": 381.9
-  },
-  {
-    "country": "Germany",
-    "ip": "130.61.239.118:443",
-    "avg_latency_ms": 381.6
-  },
-  {
-    "country": "Netherlands",
-    "ip": "185.156.172.196:443",
-    "avg_latency_ms": 375.1
-  },
-  {
-    "country": "Sweden",
-    "ip": "158.179.206.143:443",
-    "avg_latency_ms": 394.4
+    "ip": "20.106.211.232:443",
+    "avg_latency_ms": 187.3
   },
   {
     "country": "United States",
     "ip": "51.81.209.10:443",
-    "avg_latency_ms": 306.0
+    "avg_latency_ms": 171.8
   },
   {
-    "country": "Estonia",
-    "ip": "217.78.239.115:443",
-    "avg_latency_ms": 420.6
+    "country": "United States",
+    "ip": "20.39.37.65:443",
+    "avg_latency_ms": 192.6
   },
   {
-    "country": "United Kingdom",
-    "ip": "64.176.181.12:443",
-    "avg_latency_ms": 360.9
+    "country": "United States",
+    "ip": "129.80.166.159:443",
+    "avg_latency_ms": 198.7
   },
   {
-    "country": "United Kingdom",
-    "ip": "185.170.215.228:443",
-    "avg_latency_ms": 433.8
+    "country": "United States",
+    "ip": "141.148.1.33:443",
+    "avg_latency_ms": 195.5
+  },
+  {
+    "country": "United States",
+    "ip": "40.160.239.172:443",
+    "avg_latency_ms": 226.7
+  },
+  {
+    "country": "United States",
+    "ip": "158.101.97.163:443",
+    "avg_latency_ms": 209.3
+  },
+  {
+    "country": "United States",
+    "ip": "35.239.174.101:443",
+    "avg_latency_ms": 219.1
+  },
+  {
+    "country": "United States",
+    "ip": "150.136.54.5:443",
+    "avg_latency_ms": 210.2
+  },
+  {
+    "country": "United States",
+    "ip": "178.156.139.174:443",
+    "avg_latency_ms": 208.2
+  },
+  {
+    "country": "Canada",
+    "ip": "149.56.109.62:443",
+    "avg_latency_ms": 274.8
+  },
+  {
+    "country": "United States",
+    "ip": "172.212.108.47:443",
+    "avg_latency_ms": 226.1
+  },
+  {
+    "country": "United States",
+    "ip": "150.136.226.19:443",
+    "avg_latency_ms": 226.6
+  },
+  {
+    "country": "United States",
+    "ip": "8.221.126.227:443",
+    "avg_latency_ms": 239.4
   },
   {
     "country": "United Kingdom",
     "ip": "172.166.113.27:443",
-    "avg_latency_ms": 371.1
-  },
-  {
-    "country": "Italy",
-    "ip": "158.180.231.216:443",
-    "avg_latency_ms": 452.4
-  },
-  {
-    "country": "Netherlands",
-    "ip": "159.223.224.134:443",
-    "avg_latency_ms": 388.0
-  },
-  {
-    "country": "Turkey",
-    "ip": "89.144.10.78:443",
-    "avg_latency_ms": 457.6
+    "avg_latency_ms": 411.2
   },
   {
     "country": "United Kingdom",
-    "ip": "51.195.235.202:443",
-    "avg_latency_ms": 420.8
+    "ip": "64.176.181.12:443",
+    "avg_latency_ms": 415.0
   },
   {
-    "country": "Japan",
-    "ip": "210.138.37.53:443",
-    "avg_latency_ms": 513.8
+    "country": "Canada",
+    "ip": "155.138.128.135:443",
+    "avg_latency_ms": 325.6
   },
   {
-    "country": "Italy",
-    "ip": "72.146.234.10:443",
-    "avg_latency_ms": 433.2
+    "country": "United Kingdom",
+    "ip": "172.187.200.28:443",
+    "avg_latency_ms": 437.1
   },
   {
-    "country": "South Korea",
-    "ip": "152.70.232.72:443",
-    "avg_latency_ms": 511.5
+    "country": "Netherlands",
+    "ip": "185.156.172.196:443",
+    "avg_latency_ms": 463.6
   },
   {
-    "country": "Switzerland",
-    "ip": "146.70.233.25:443",
-    "avg_latency_ms": 461.4
-  },
-  {
-    "country": "Sweden",
-    "ip": "16.171.118.250:443",
-    "avg_latency_ms": 528.4
+    "country": "United States",
+    "ip": "34.132.50.119:443",
+    "avg_latency_ms": 357.9
   },
   {
     "country": "Japan",
     "ip": "161.33.15.101:443",
-    "avg_latency_ms": 491.2
+    "avg_latency_ms": 412.3
+  },
+  {
+    "country": "Japan",
+    "ip": "210.138.37.53:443",
+    "avg_latency_ms": 417.7
+  },
+  {
+    "country": "United States",
+    "ip": "204.12.225.226:443",
+    "avg_latency_ms": 353.4
   },
   {
     "country": "Switzerland",
-    "ip": "140.238.208.240:443",
-    "avg_latency_ms": 502.9
+    "ip": "146.70.233.25:443",
+    "avg_latency_ms": 494.7
   },
   {
-    "country": "Singapore",
-    "ip": "43.133.61.219:443",
-    "avg_latency_ms": 607.9
+    "country": "Netherlands",
+    "ip": "159.223.224.134:443",
+    "avg_latency_ms": 468.2
   },
   {
-    "country": "Singapore",
-    "ip": "43.156.181.203:443",
-    "avg_latency_ms": 610.7
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "219.76.13.167:443",
-    "avg_latency_ms": 565.2
-  },
-  {
-    "country": "Singapore",
-    "ip": "150.109.11.223:443",
-    "avg_latency_ms": 612.6
-  },
-  {
-    "country": "Poland",
-    "ip": "178.255.46.176:443",
-    "avg_latency_ms": 544.3
-  },
-  {
-    "country": "Sweden",
-    "ip": "51.21.156.13:443",
-    "avg_latency_ms": 589.5
+    "country": "Canada",
+    "ip": "167.114.67.25:443",
+    "avg_latency_ms": 382.1
   },
   {
     "country": "Singapore",
     "ip": "43.156.116.194:443",
-    "avg_latency_ms": 627.9
+    "avg_latency_ms": 553.3
+  },
+  {
+    "country": "Italy",
+    "ip": "158.180.231.216:443",
+    "avg_latency_ms": 540.3
+  },
+  {
+    "country": "Brazil",
+    "ip": "201.16.130.6:443",
+    "avg_latency_ms": 550.9
   },
   {
     "country": "Sweden",
-    "ip": "51.20.160.11:443",
-    "avg_latency_ms": 618.3
-  },
-  {
-    "country": "Turkey",
-    "ip": "185.200.36.36:443",
-    "avg_latency_ms": 657.0
+    "ip": "158.179.206.143:443",
+    "avg_latency_ms": 506.1
   },
   {
     "country": "Singapore",
-    "ip": "168.138.189.91:443",
-    "avg_latency_ms": 661.4
+    "ip": "164.52.2.100:443",
+    "avg_latency_ms": 579.9
   },
   {
-    "country": "Ukraine",
-    "ip": "31.41.221.121:443",
-    "avg_latency_ms": 674.4
+    "country": "Singapore",
+    "ip": "43.156.181.203:443",
+    "avg_latency_ms": 570.4
   },
   {
-    "country": "India",
-    "ip": "20.235.220.189:443",
-    "avg_latency_ms": 693.4
+    "country": "Singapore",
+    "ip": "150.109.11.223:443",
+    "avg_latency_ms": 574.3
   },
   {
-    "country": "India",
-    "ip": "98.70.26.236:443",
-    "avg_latency_ms": 690.3
+    "country": "United Kingdom",
+    "ip": "51.195.235.202:443",
+    "avg_latency_ms": 537.7
   },
   {
-    "country": "Australia",
-    "ip": "45.77.236.204:443",
-    "avg_latency_ms": 631.2
+    "country": "Singapore",
+    "ip": "164.52.2.98:443",
+    "avg_latency_ms": 584.3
+  },
+  {
+    "country": "Italy",
+    "ip": "72.146.234.10:443",
+    "avg_latency_ms": 515.5
+  },
+  {
+    "country": "Germany",
+    "ip": "130.61.239.118:443",
+    "avg_latency_ms": 500.0
   },
   {
     "country": "Australia",
     "ip": "192.9.181.215:443",
-    "avg_latency_ms": 665.8
+    "avg_latency_ms": 593.8
   },
   {
-    "country": "Kazakhstan",
-    "ip": "185.234.114.155:443",
-    "avg_latency_ms": 719.8
+    "country": "Hong Kong",
+    "ip": "219.76.13.181:443",
+    "avg_latency_ms": 567.6
   },
   {
-    "country": "Bangladesh",
-    "ip": "103.115.253.253:443",
-    "avg_latency_ms": 770.4
+    "country": "Hong Kong",
+    "ip": "219.76.13.167:443",
+    "avg_latency_ms": 566.0
   },
   {
-    "country": "South Africa",
-    "ip": "102.130.120.40:443",
-    "avg_latency_ms": 810.0
+    "country": "Sweden",
+    "ip": "51.20.160.11:443",
+    "avg_latency_ms": 675.5
+  },
+  {
+    "country": "Turkey",
+    "ip": "89.144.10.78:443",
+    "avg_latency_ms": 582.4
+  },
+  {
+    "country": "Australia",
+    "ip": "45.77.236.204:443",
+    "avg_latency_ms": 590.8
+  },
+  {
+    "country": "India",
+    "ip": "4.240.110.47:443",
+    "avg_latency_ms": 694.3
+  },
+  {
+    "country": "Singapore",
+    "ip": "164.52.2.99:443",
+    "avg_latency_ms": 607.0
+  },
+  {
+    "country": "Singapore",
+    "ip": "43.133.61.219:443",
+    "avg_latency_ms": 605.4
+  },
+  {
+    "country": "United Kingdom",
+    "ip": "185.170.215.228:443",
+    "avg_latency_ms": 591.6
+  },
+  {
+    "country": "India",
+    "ip": "20.235.220.189:443",
+    "avg_latency_ms": 709.8
+  },
+  {
+    "country": "Switzerland",
+    "ip": "140.238.208.240:443",
+    "avg_latency_ms": 584.4
+  },
+  {
+    "country": "Singapore",
+    "ip": "168.138.189.91:443",
+    "avg_latency_ms": 634.6
+  },
+  {
+    "country": "Sweden",
+    "ip": "16.171.118.250:443",
+    "avg_latency_ms": 624.5
+  },
+  {
+    "country": "Sweden",
+    "ip": "51.21.156.13:443",
+    "avg_latency_ms": 695.6
+  },
+  {
+    "country": "Turkey",
+    "ip": "185.200.36.36:443",
+    "avg_latency_ms": 693.5
+  },
+  {
+    "country": "Poland",
+    "ip": "178.255.46.176:443",
+    "avg_latency_ms": 657.2
+  },
+  {
+    "country": "India",
+    "ip": "98.70.26.236:443",
+    "avg_latency_ms": 716.0
   },
   {
     "country": "Bangladesh",
     "ip": "103.81.172.34:443",
-    "avg_latency_ms": 827.5
+    "avg_latency_ms": 746.0
+  },
+  {
+    "country": "Kazakhstan",
+    "ip": "185.234.114.155:443",
+    "avg_latency_ms": 758.6
+  },
+  {
+    "country": "Bangladesh",
+    "ip": "103.115.253.253:443",
+    "avg_latency_ms": 796.2
+  },
+  {
+    "country": "Ukraine",
+    "ip": "31.41.221.121:443",
+    "avg_latency_ms": 785.6
+  },
+  {
+    "country": "South Africa",
+    "ip": "102.130.120.40:443",
+    "avg_latency_ms": 800.7
   },
   {
     "country": "Bangladesh",
     "ip": "103.159.170.124:443",
-    "avg_latency_ms": 862.7
+    "avg_latency_ms": 891.2
   },
   {
     "country": "India",
     "ip": "134.209.148.128:443",
-    "avg_latency_ms": 809.6
+    "avg_latency_ms": 883.0
   },
   {
     "country": "Switzerland",
     "ip": "195.141.59.27:443",
-    "avg_latency_ms": 994.4
+    "avg_latency_ms": 1166.9
   },
   {
     "country": "United States",
     "ip": "147.135.10.209:443",
-    "avg_latency_ms": 1161.1
+    "avg_latency_ms": 1261.2
   }
 ]
